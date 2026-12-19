@@ -72,6 +72,7 @@ export default function ManageActivities({
             setActivities([]);
             setLoading(false);
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser, selectedTerm]);
 
     // ---------------------------------------

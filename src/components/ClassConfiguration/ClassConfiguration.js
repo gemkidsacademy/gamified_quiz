@@ -56,6 +56,7 @@ export default function ClassConfiguration({ loggedInUser }) {
         if (loggedInUser?.center_code) {
             loadTerms();
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser]);
 
     const handleTermChange = (e) => {

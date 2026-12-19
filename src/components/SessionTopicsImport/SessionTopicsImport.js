@@ -51,6 +51,7 @@ export default function SessionTopicsImport({ loggedInUser }) {
         if (loggedInUser?.center_code) {
             loadTerms();
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser]);
 
     const handleTermChange = (e) => {

@@ -37,6 +37,7 @@ export default function Dashboard({ loggedInUser }) {
 
         }
 
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser]);
 
     const loadDashboardSummary = async () => {

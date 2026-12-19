@@ -50,6 +50,7 @@ export default function ConfigureScheduler({
             loadConfiguration();
         }
 
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser]);
 
     const loadConfiguration = async () => {

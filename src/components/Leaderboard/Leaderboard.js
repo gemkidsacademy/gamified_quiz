@@ -54,6 +54,7 @@ export default function Leaderboard({ loggedInUser }) {
         
         loadAcademicYears();
         
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
 

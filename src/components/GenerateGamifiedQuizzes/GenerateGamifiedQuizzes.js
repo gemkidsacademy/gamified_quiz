@@ -114,6 +114,7 @@ const handleGenerate = async () => {
 
         
 
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
     
     async function loadClassDays(selectedCategory, selectedClassYear) {

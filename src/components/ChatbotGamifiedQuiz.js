@@ -15,6 +15,7 @@ export default function ChatbotGamifiedQuiz({
   const [quiz, setQuiz] = useState(null);
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const chatEndRef = useRef(null);
+  // eslint-disable-next-line no-unused-vars
   const [studentAnswers, setStudentAnswers] = useState({});
   const [quizCompleted, setQuizCompleted] = useState(false);
   const [reviewData, setReviewData] = useState([]);

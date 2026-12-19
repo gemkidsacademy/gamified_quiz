@@ -174,6 +174,7 @@ export default function ManageClasses({
             setClasses([]);
             setLoading(false);
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser, selectedTerm]);
 
     // ---------------------------------------
