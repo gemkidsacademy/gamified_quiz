@@ -106,6 +106,7 @@ export default function HomeworkSupportAdmin({ loggedInUser }) {
     }
 
     loadHomeworkSupportData();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [loggedInUser]);
 
   const loadHomeworkSupportData = async () => {
@@ -229,6 +230,7 @@ export default function HomeworkSupportAdmin({ loggedInUser }) {
     }));
   };
 
+  // eslint-disable-next-line no-unused-vars
   const formatTimeLabel = (time) => {
     if (!time) return "";
     const [hours, minutes] = time.split(":");

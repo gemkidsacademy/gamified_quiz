@@ -129,6 +129,7 @@ export default function AddClass({
         if (loggedInUser) {
             initializeForm();
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser, editingClass, selectedTerm]);
 
     const handleSubmit = async (e) => {

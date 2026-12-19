@@ -53,6 +53,7 @@ export default function ActivityTypes({ loggedInUser }) {
         if (loggedInUser?.center_code) {
             loadTerms();
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser]);
 
     const handleEdit = (activity) => {

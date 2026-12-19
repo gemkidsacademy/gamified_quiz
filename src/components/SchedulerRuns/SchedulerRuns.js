@@ -7,6 +7,7 @@ export default function SchedulerRuns({ loggedInUser }) {
     const [runs, setRuns] = useState([]);
     const [loadingRuns, setLoadingRuns] = useState(false);
 
+    // eslint-disable-next-line no-unused-vars
     const [selectedRunId, setSelectedRunId] = useState(null);
     const [selectedRun, setSelectedRun] = useState(null);
 
@@ -17,6 +18,7 @@ export default function SchedulerRuns({ loggedInUser }) {
         if (loggedInUser?.center_code) {
             loadSchedulerRuns();
         }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [loggedInUser]);
 
     const loadSchedulerRuns = async () => {

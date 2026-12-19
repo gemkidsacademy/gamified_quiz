@@ -42,6 +42,7 @@ export default function ManageTerms({ loggedInUser, onBack }) {
     if (loggedInUser?.center_code) {
       fetchTerms();
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [loggedInUser]);
 
   const handleDelete = async (termId) => {
