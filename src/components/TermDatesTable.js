@@ -1,6 +1,9 @@
 import React, { useEffect, useState } from "react";
 import "./TermDatesTable.css";
 
+// Reads "2026-01-27" as that day in the viewer's timezone, not midnight UTC.
+const formatDate = (date) => new Date(`${date}T00:00:00`).toLocaleDateString();
+
 export default function TermDatesTable() {
   const [terms, setTerms] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -47,8 +50,8 @@ export default function TermDatesTable() {
           <tr key={term.id}>
             <td>{term.id}</td>
             <td>{term.year}</td>
-            <td>{new Date(term.termStartDate).toLocaleDateString()}</td>
-            <td>{new Date(term.termEndDate).toLocaleDateString()}</td>
+            <td>{formatDate(term.termStartDate)}</td>
+            <td>{formatDate(term.termEndDate)}</td>
           </tr>
         ))}
       </tbody>
