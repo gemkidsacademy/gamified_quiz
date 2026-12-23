@@ -24,8 +24,6 @@ export default function GuestLoginPage({
 
     const [error, setError] = useState("");
 
-    const [contactMethod, setContactMethod] = useState("email");
-
     
     const [availableYears, setAvailableYears] = useState([]);
 
@@ -51,7 +49,7 @@ export default function GuestLoginPage({
         }
 
         if (!contact.trim()) {
-            setError("Please enter your email or mobile number.");
+            setError("Please enter your email address.");
             return;
         }
 
@@ -97,12 +95,9 @@ export default function GuestLoginPage({
 
                     full_name: fullName,
 
-                    contact_method: contactMethod,
+                    contact_method: "email",
 
-                    contact:
-                        contactMethod === "email"
-                            ? contact.trim().toLowerCase()
-                            : contact.trim(),
+                    contact: contact.trim().toLowerCase(),
 
                     category: category,
 
@@ -292,60 +287,10 @@ export default function GuestLoginPage({
                         onChange={(e) => setFullName(e.target.value)}
                     />
 
-                    <div style={styles.toggleContainer}>
-
-                        <button
-                            type="button"
-                            style={{
-                                ...styles.toggleButton,
-                                ...(contactMethod === "email"
-                                    ? styles.activeToggle
-                                    : {})
-                            }}
-                            onClick={() => {
-
-                                setContactMethod("email");
-
-                                setContact("");
-
-                            }}
-                        >
-                            Email
-                        </button>
-
-                        <button
-                            type="button"
-                            style={{
-                                ...styles.toggleButton,
-                                ...(contactMethod === "whatsapp"
-                                    ? styles.activeToggle
-                                    : {})
-                            }}
-                            onClick={() => {
-
-                                setContactMethod("whatsapp");
-
-                                setContact("");
-
-                            }}
-                        >
-                            SMS
-                        </button>
-
-                    </div>
-
                     <input
-                        type={
-                            contactMethod === "email"
-                                ? "email"
-                                : "tel"
-                        }
+                        type="email"
                         style={styles.input}
-                        placeholder={
-                            contactMethod === "email"
-                                ? "Email Address"
-                                : "WhatsApp Number (e.g. +61412345678)"
-                        }
+                        placeholder="Email Address"
                         value={contact}
                         onChange={(e) => setContact(e.target.value)}
                     />
@@ -609,44 +554,6 @@ export default function GuestLoginPage({
         fontWeight:"500",
 
     },
-    toggleContainer:{
-
-        display:"flex",
-
-        marginBottom:"18px",
-
-        borderRadius:"10px",
-
-        overflow:"hidden",
-
-        border:"1px solid #d9d9d9",
-
-    },
-    toggleButton:{
-
-        flex:1,
-
-        padding:"14px",
-
-        border:"none",
-
-        background:"#ffffff",
-
-        cursor:"pointer",
-
-        fontSize:"16px",
-
-        fontWeight:"600",
-
-    },
-    activeToggle:{
-
-        background:"#2E9B43",
-
-        color:"#ffffff",
-
-    },
-
     error:{
 
         color:"#d32f2f",
