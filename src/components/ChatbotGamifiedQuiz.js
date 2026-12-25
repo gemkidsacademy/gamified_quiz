@@ -652,6 +652,12 @@ export default function ChatbotGamifiedQuiz({
           <strong>Correct answer:</strong> {item.correct_answer}
         </div>
 
+        {item.explanation && (
+          <div className="review-answer">
+            <strong>Why:</strong> {item.explanation}
+          </div>
+        )}
+
         <div
           className={`review-result ${
             item.is_correct ? "correct-text" : "wrong-text"
